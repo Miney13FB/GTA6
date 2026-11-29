@@ -1,0 +1,8 @@
+{
+  "appId": "com.gta6life.app",
+  "appName": "GTA6 LIFE",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0b0710"
+  }
+}
